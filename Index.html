@@ -1,0 +1,2009 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Famous Monuments</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="indexstyle.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark gradient-nav sticky-top">
+    <div class="container">
+
+      <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="images/SmallSquareLogoJpg.jpg" height="45" class="me-2" style="background-color: transparent;">
+        <span class="fw-bold fs-5 text-white">Historical Monuments</span>
+      </a>
+
+      <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link px-3" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#about-us">About US</a></li>
+
+          <!-- Zones Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle px-3" href="#" id="zonesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Zones
+            </a>
+            <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="zonesDropdown">
+              <li><a class="dropdown-item" href="#northzone">North Zone</a></li>
+              <li><a class="dropdown-item" href="#southzone">South Zone</a></li>
+              <li><a class="dropdown-item" href="#eastzone">East Zone</a></li>
+              <li><a class="dropdown-item" href="#westzone">West Zone</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link px-3" href="#home">7 Wonders</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#advertise">Advertise</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#feedback2">Feedback</a></li>
+          <li class="nav-item"><a class="nav-link px-3" href="#sitemap">Site Map</a></li>
+          <li class="nav-item ms-2"><a class="btn btn-light rounded-pill px-4" href="#feedback2">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- CAROUSEL -->
+  <div id="home"></div>
+
+  <div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+
+    <div class="carousel-indicators">
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3"></button>
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4"></button>
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="5"></button>
+      <button data-bs-target="#carouselExampleCaptions" data-bs-slide-to="6"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- SLIDE 1 -->
+      <div class="carousel-item active">
+        <img src="images/4.webp" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>TAJ MAHAL</h5>
+          <p>The Taj Mahal is a world-famous white marble monument in India, built by Emperor Shah Jahan in memory of
+            his wife Mumtaz Mahal. It is admired for its beautiful design and is considered one of the greatest examples
+            of Mughal architecture.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#tajModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 2 -->
+      <div class="carousel-item">
+        <img src="images/collosseum.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Collosseum Of Itly</h5>
+          <p>The Colosseum of Italy is a historic amphitheater located in Rome, built during the Roman Empire.
+            It was used for gladiator fights and public spectacles and remains a powerful symbol of ancient Roman
+            architecture.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#gizaModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 3 -->
+      <div class="carousel-item">
+        <img src="images/william-olivieri-HwY9R6_YzgM-unsplash.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>The Great Wall Of China</h5>
+          <p>The Great Wall of China is a long series of walls built to protect ancient Chinese states from invasions.
+            It stretches thousands of kilometers and is one of the most impressive architectural achievements in
+            history.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#chinaModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 4 -->
+      <div class="carousel-item">
+        <img src="images/willian-justen-de-vasconcellos-4hMET7vYTAQ-unsplash.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Machu Picchu</h5>
+          <p>Machu Picchu is an ancient Incan city located high in the Andes Mountains of Peru. It is famous for its
+            stone architecture, scenic location, and advanced construction built without modern tools.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#machuModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 5 -->
+      <div class="carousel-item">
+        <img src="images/petra.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Petra</h5>
+          <p>Petra is an ancient city in Jordan, famous for its rock-cut architecture and rose-red stone structures
+            carved into cliffs.
+            It was built by the Nabataeans and is now a UNESCO World Heritage Site and one of the New Seven Wonders of
+            the World.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#machuModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 6 -->
+      <div class="carousel-item">
+        <img src="images/effie-kimble-aMBnG1e9kiE-unsplash.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Christ the Redeemer</h5>
+          <p>Christ the Redeemer is a famous statue located in Rio de Janeiro, Brazil, standing atop Mount Corcovado.
+            It symbolizes peace and Christianity and is one of the New Seven Wonders of the World.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#machuModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+      <!-- SLIDE 7 -->
+      <div class="carousel-item">
+        <img src="images/chichen.jpg" class="d-block w-100">
+        <div class="carousel-caption">
+          <h5>Chichén Itzá</h5>
+          <p>Chichén Itzá is an ancient Mayan city located in Mexico, famous for its pyramid known as El Castillo.
+            It was an important center of Mayan civilization and is one of the New Seven Wonders of the World.</p>
+          <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#machuModal" id="mp">Read More</button>
+        </div>
+      </div>
+
+    </div>
+
+    <button class="carousel-control-prev" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+
+  <!-- ABOUT US SECTION -->
+  <section class="about-section py-5" id="about-us">
+    <div class="container">
+
+      <h1 class="text-center mb-5 about-heading">About Us</h1>
+
+      <div class="row align-items-center g-4">
+
+        <div class="col-md-6 col-12">
+          <h2 class="fw-bold mb-3">About US</h2>
+
+          <p class="about-text">
+            Welcome to Historical Monuments of the World, a platform dedicated to exploring and preserving the rich
+            heritage of historical monuments from across the globe. Our website is designed to provide accurate,
+            informative, and engaging details about famous historic places that reflect the culture, history, and
+            achievements of ancient civilizations.
+
+            We have categorized historical monuments zone-wise—North, South, East, and West—to make navigation simple
+            and user-friendly. Each monument featured on our website includes its historical background, significance,
+            images, and detailed descriptions to help visitors understand its importance in world history.
+
+            Our mission is to educate students, researchers, and history enthusiasts by offering a centralized source of
+            information about world heritage sites. We also provide downloadable resources such as PDF and DOC files for
+            educational purposes, making learning more accessible and convenient.
+
+            In addition to historical information, our website includes a gallery section, seven wonders of the world,
+            and helpful travel-related advertisements such as bus and flight services to assist visitors in planning
+            their journeys.
+
+            We aim to create an informative, responsive, and visually appealing website that promotes awareness and
+            appreciation of historical monuments around the world.
+          </p>
+
+          <button class="btn btn-primary rounded-pill px-4 mt-3" data-bs-toggle="modal"
+            data-bs-target="#aboutModal">Explore More</button>
+
+          <!-- Accordion -->
+          <div class="accordion mt-4 shadow-sm" id="monumentAccordion">
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#a1">
+                  Colosseum
+                </button>
+              </h2>
+              <div id="a1" class="accordion-collapse collapse show" data-bs-parent="#monumentAccordion">
+                <div class="accordion-body">
+                  The Colosseum is a grand Roman amphitheater known for its massive structure
+                  and engineering excellence. It remains one of the strongest symbols of
+                  ancient Roman civilization.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a2">
+                  Petra
+                </button>
+              </h2>
+              <div id="a2" class="accordion-collapse collapse" data-bs-parent="#monumentAccordion">
+                <div class="accordion-body">
+                  Petra is a rock-carved ancient city famous for its unique architecture and
+                  desert setting. It shows advanced planning and artistic stone work.
+                </div>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <h2 class="accordion-header">
+                <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#a3">
+                  Machu Picchu
+                </button>
+              </h2>
+              <div id="a3" class="accordion-collapse collapse" data-bs-parent="#monumentAccordion">
+                <div class="accordion-body">
+                  Machu Picchu is a historic mountain city built by the Inca civilization.
+                  Its precise stone construction and location make it one of the most admired
+                  heritage sites in the world.
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-md-6 col-12 text-center">
+          <img src="images/pourya-gohari-WzfWn1hddz8-unsplash.jpg" class="img-fluid rounded-4 shadow-lg about-img"
+            alt="Monument Image">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MODALS UNIQUE FOR EACH SLIDE -->
+
+  <!-- Taj Mahal -->
+  <div class="modal fade" id="tajModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History Of TAJ MAHAL</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="l2">
+          <p>The Taj Mahal is a stunning white marble mausoleum in Agra, India, built by Mughal Emperor Shah Jahan for
+            his beloved wife, Mumtaz Mahal, who died in 1631 during childbirth. Construction began in 1632 and took over
+            20 years, combining Indian, Persian, and Islamic architectural styles to create an unparalleled symbol of
+            love, with intricate inlays of precious stones, gardens, and reflecting pools. It stands as a UNESCO World
+            Heritage site and a pinnacle of Mughal architecture.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Colloseum-->
+  <div class="modal fade" id="gizaModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History About Colloseum Of Itly</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div>
+          <p>The Colosseum of Italy, also known as the Flavian Amphitheatre, is a magnificent historical monument
+            located in Rome and is one of the most iconic structures of the ancient Roman Empire. It was constructed in
+            the 1st century AD and could hold around 50,000 spectators who gathered to watch gladiatorial contests,
+            public shows, animal hunts, and dramatic performances. The Colosseum reflects the advanced engineering and
+            architectural skills of the Romans, with its massive stone structure, arches, and complex underground
+            passages.
+
+            Today, the Colosseum is recognized as a UNESCO World Heritage Site and is one of the New Seven Wonders of
+            the World. It stands as a powerful symbol of Roman history, culture, and innovation, attracting millions of
+            visitors from around the world each year who come to admire its grandeur and historical importance.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Great Wall -->
+  <div class="modal fade" id="chinaModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History About Great Wall Of China</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="l2">
+          <p>The Great Wall of China is one of the most remarkable historical monuments in the world, built over many
+            centuries to protect Chinese kingdoms and empires from invasions and raids. Construction began more than
+            2,000 years ago and continued through different dynasties, especially during the Ming Dynasty, when many of
+            the strong stone and brick sections were completed. The wall is not a single continuous structure but a vast
+            network of walls, watchtowers, forts, and passes stretching thousands of kilometers across mountains,
+            deserts, and plains. It was used not only for defense but also for border control, communication, and trade
+            monitoring along important routes. The design shows advanced ancient engineering, with materials chosen
+            based on local availability, such as stone, brick, and packed earth. Today, the Great Wall is recognized as
+            a UNESCO World Heritage Site and is one of the most visited landmarks in the world, admired for its scale,
+            history, and architectural strength.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Machu Picchu -->
+  <div class="modal fade" id="machuModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History About Machu Picchu</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="l2">
+          <p>Machu Picchu is a famous ancient Incan city located high in the Andes Mountains of Peru, built in the 15th
+            century and later forgotten for hundreds of years before being rediscovered in 1911. It is known for its
+            remarkable stone construction, where large blocks were precisely cut and fitted together without the use of
+            cement or modern tools. The site includes temples, terraces, houses, and ceremonial spaces, showing that it
+            was an important cultural and administrative center of the Inca civilization. Its mountain-top location
+            provides natural protection and breathtaking views, while its advanced drainage and farming terrace systems
+            demonstrate impressive engineering knowledge. Historians believe Machu Picchu may have been a royal estate
+            or sacred religious site. Today, it is a UNESCO World Heritage Site and one of the most visited historical
+            landmarks in the world, admired for both its mystery and architectural brilliance.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Petra-->
+  <div class="modal fade" id="machuModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History About Petra</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="l2">
+          <p>Petra is an ancient historical city located in present-day Jordan and is famous for its rock-cut
+            architecture and rose-red stone buildings. It was established around the 4th century BC by the Nabataeans,
+            an Arab civilization that made Petra a major center for trade, connecting routes between Arabia, Egypt, and
+            the Mediterranean region. The city was expertly carved into sandstone cliffs and included advanced water
+            management systems, which allowed it to thrive in a desert environment.
+
+            Over time, Petra declined due to changes in trade routes and natural disasters such as earthquakes, and it
+            was eventually abandoned and forgotten by the Western world for centuries. It was rediscovered in 1812 and
+            is now recognized as a UNESCO World Heritage Site and one of the New Seven Wonders of the World. Today,
+            Petra stands as a remarkable symbol of ancient engineering, culture, and artistic achievement.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Christ the Redeemer-->
+  <div class="modal fade" id="machuModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History About Christ the Redeemer</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="l2">
+          <p>Christ the Redeemer is a colossal statue of Jesus Christ located in Rio de Janeiro, Brazil, atop the
+            700-meter-high Mount Corcovado. Completed in 1931, it stands 30 meters tall with outstretched arms spanning
+            28 meters, symbolizing peace, welcoming, and the Christian faith. The statue was designed by French sculptor
+            Paul Landowski and built by Brazilian engineer Heitor da Silva Costa, becoming an iconic symbol of Brazil
+            and a major tourist attraction. Today, Christ the Redeemer is recognized as one of the New Seven Wonders of
+            the World, drawing millions of visitors every year who admire its cultural, religious, and architectural
+            significance.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!--chichen itza
+   -->
+  <div class="modal fade" id="machuModal">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">History About Chichen Itza</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body" id="l2">
+          <p>Chichén Itzá is a large pre-Columbian archaeological site built by the Maya civilization, located in the
+            Yucatán Peninsula of Mexico. It was a major political, economic, and religious center between the 7th and
+            10th centuries AD. The city is renowned for its impressive structures, including the iconic pyramid El
+            Castillo, the Temple of the Warriors, and the Great Ball Court. Chichén Itzá showcases the advanced
+            knowledge of the Maya in astronomy, architecture, and mathematics, reflected in the precise alignment of its
+            buildings. Today, it is recognized as a UNESCO World Heritage Site and one of the New Seven Wonders of the
+            World, attracting millions of visitors from around the globe who come to admire its historical and cultural
+            significance.</p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          <button class="btn btn-primary">Understood</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- About Modal -->
+  <div class="modal fade" id="aboutModal">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" style="color: black;">Project Information</h5>
+        </div>
+        <div class="modal-body">
+          <h1></h1>
+          <p style="color: black;">
+          <h3 style="color: black;">🌍 About Us</h3>
+          <p style="color: black;"> Discovering the Timeless Wonders of History
+            Welcome to Our World of Historical Monuments
+
+            Welcome to our Historical Monuments website — a digital gateway to the most breathtaking, inspiring, and
+            culturally significant landmarks from around the globe. Our platform is dedicated to exploring the stories,
+            architecture, heritage, and cultural depth of monuments that have shaped civilizations across centuries.
+
+            History is not just about dates and events. It is about people, creativity, ambition, sacrifice, and legacy.
+            Every monument tells a story — a story of power, art, faith, innovation, or resilience. Through this
+            website,
+            we aim to bring those stories closer to you.</p>
+
+          <h3 style="color: black;">🌎 Our Mission</h3>
+
+          <p style="color: black;"> Our mission is simple yet powerful:
+
+            To educate people about historical monuments around the world
+
+            To preserve cultural awareness through digital knowledge
+
+            To make learning history engaging and accessible
+
+            To inspire curiosity about global heritage
+
+            We believe that understanding history helps us understand ourselves. By learning about the past, we build a
+            better future.
+          </p>
+          <h4 style="color: black;">🏛 What Our Website Offers</h4>
+
+          <p style="color: black;"> Our website presents detailed information about historical monuments categorized
+            zone-wise:
+
+            North Zone
+
+            South Zone
+
+            East Zone
+
+            West Zone
+
+            This structured categorization allows visitors to explore monuments based on geographical regions. Each
+            monument page includes:
+
+            Historical background
+
+            Construction details
+
+            Cultural importance
+
+            Architectural style
+
+            Interesting facts
+
+            Image gallery
+
+            We aim to provide accurate and well-organized information that is both educational and engaging.
+          </p>
+          <h4 style="color: black;">✨ The Importance of Historical Monuments</h4>
+
+          <p style="color: black;"> Historical monuments are more than just buildings made of stone and marble. They
+            represent:
+
+            The creativity of ancient architects
+
+            The strength of civilizations
+
+            Religious and cultural beliefs
+
+            Political power and leadership
+
+            Technological advancement of their time
+
+            From the majestic pyramids of Egypt to the romantic Taj Mahal, from the mighty Great Wall of China to the
+            artistic Colosseum of Rome — each monument stands as a symbol of human achievement.</p>
+
+          <h4 style="color: black;">🌟 Seven Wonders Section</h4>
+
+          <p style="color: black;">Our website includes a dedicated section for the Seven Wonders of the World, where
+            visitors can explore:
+
+            The historical significance of each wonder
+
+            Construction mysteries and engineering brilliance
+
+            Cultural impact across generations
+
+            Fascinating facts and global recognition
+
+            These wonders represent the pinnacle of architectural and cultural excellence.
+          </p>
+          <h4 style="color: black;">🖼 Gallery Section</h4>
+
+          <p style="color: black;">The Gallery section is designed to visually connect visitors with history. Images
+            help us experience monuments
+            beyond words. Through high-quality visuals, users can explore:
+
+            Architectural details
+
+            Monument structures
+
+            Surrounding landscapes
+
+            Artistic carvings and patterns
+
+            Visual learning enhances memory and understanding, making history more interesting.</p>
+
+          <h4 style="color: black;">📩 Contact & Feedback</h4>
+
+          <p style="color: black;">We value our visitors and believe in continuous improvement. Our website includes:
+
+            A Contact Us section
+
+            A Feedback form
+
+            A Sitemap for easy navigation
+
+            We encourage users to share suggestions, corrections, and ideas. Your feedback helps us grow and improve.
+          </p>
+          <h4 style="color: black;">🎯 Why We Created This Website</h4>
+
+          <p style="color: black;"> This website was created with the vision of combining technology and history. In
+            today's digital world,
+            information should be:
+
+            Easily accessible
+
+            Well organized
+
+            Responsive on all devices
+
+            Visually appealing
+
+            Our goal was to design a responsive and user-friendly platform that works smoothly on desktops, tablets, and
+            mobile devices.</p>
+
+          <h4 style="color: black;">💡 Our Values</h4>
+
+          <p style="color: black;"> We believe in:
+
+            Accuracy
+
+            Simplicity
+
+            Accessibility
+
+            Educational growth
+
+            Cultural respect
+
+            We carefully research information before publishing to ensure authenticity and clarity.</p>
+
+          <h4 style="color: black;">👨‍💻 Designed with Passion</h4>
+          <p style="color: black;">
+            This website is not just a project — it is a passion-driven effort. Every section, every page, and every
+            feature is thoughtfully designed to create a seamless user experience.
+
+            From navigation bar to gallery, from monument cards to feedback section — every component is built to
+            maintain
+            design consistency and responsiveness.</p>
+
+          <h4 style="color: black;">📚 Educational Purpose
+          </h4>
+          <p style="color: black;"> Our platform is especially useful for:
+
+            Students
+
+            Teachers
+
+            History enthusiasts
+
+            Researchers
+
+            Travelers
+
+            Cultural explorers
+          </p>
+          It serves as a quick reference guide as well as an in-depth informational resource.
+
+          <h4 style="color: black;">🌐 Connecting the World Through Heritage</h4>
+
+          <p style="color: black;">History connects humanity. Monuments built centuries ago continue to inspire millions today. By showcasing
+          monuments from different regions of the world, we aim to promote global unity and cultural understanding.
+
+          No matter where you come from, history belongs to all of us.
+</p>
+          <h4 style="color: black;">🚀 Future Goals</h4>
+
+         <p style="color: black;"> We aim to continuously expand our platform by:
+
+          Adding more monuments
+
+          Including interactive maps
+
+          Adding timeline features
+
+          Introducing virtual tours
+
+          Expanding historical research content
+
+          Enhancing design and performance
+
+          Our journey does not stop here. We are committed to growth and innovation.</p>
+
+          <h4 style="color: black;">
+            🤝 Join Us on This Journey</h4>
+<p  style="color: black;">
+    We invite you to explore, learn, and appreciate the beauty of historical monuments. Let history inspire you.
+          Let architecture amaze you. Let culture connect you.
+
+          Thank you for visiting our Historical Monuments website.
+
+          Together, let’s preserve the stories of the past for the generations of the future.
+</p>
+        </p>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Making zones section -->
+  <!-- Making north zone -->
+  <section class="py-5" id="northzone">
+    <div class="container">
+      <h1 class="text-center mb-5 about-heading">North Zone</h1>
+
+      <div class="row g-4">
+        <!-- ================= CARD TEMPLATE START ================= -->
+
+
+        <!-- Pyramids of Giza -->
+        <div class="col-md-4">
+          <div class="card gallery-card h-100 shadow-sm">
+
+            <img src="images/osama-elsayed-vqRMXgVtGXM-unsplash.jpg" class="card-img-top card-img-custom"
+              alt="Pyramids Image">
+
+            <div class="card-body d-flex flex-column">
+
+              <h5 class="card-title">Pyramids of Giza</h5>
+
+              <p class="card-text">
+                Ancient stone pyramids in Egypt, built as royal tombs for the pharaohs,
+                showing incredible engineering skills.
+              </p>
+
+              <!-- Buttons Section -->
+              <div class="mt-auto d-flex gap-2">
+
+                <a href="giza2.html" class="btn btn-primary flex-fill">
+                  Read More
+                </a>
+
+                <a href="#feedback" class="btn btn-primary flex-fill">
+                  Feedback
+                </a>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- FEEDBACK MODAL -->
+        <div class="popup" id="popup">
+          <div class="form-box">
+<span class="close-btn" onclick="closeFeedback()">
+  <i class="fa-solid fa-xmark"></i>
+</span>
+            <h4 class="mb-3 text-center">Give Feedback</h4>
+            <p class="error-text" id="error">Please fill all fields correctly ⭐</p>
+
+            <form id="feedbackForm">
+              <input type="hidden" id="monumentName">
+
+              <div class="mb-3">
+                <input type="text" id="userName" class="form-control" placeholder="Your Name">
+              </div>
+
+              <div class="mb-3">
+                <input type="email" id="userEmail" class="form-control" placeholder="Email">
+              </div>
+
+              <div class="mb-3">
+                <select id="experience" class="form-select">
+                  <option value="">Select Experience</option>
+                  <option>😍 Excellent</option>
+                  <option>😊 Good</option>
+                  <option>😐 Average</option>
+                  <option>😞 Poor</option>
+                </select>
+              </div>
+
+              <div class="mb-3">
+                <textarea id="message" class="form-control" rows="3" placeholder="Your Feedback"></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-success w-100">
+                Submit Feedback
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- SUCCESS MODAL -->
+        <div class="success-popup" id="success">
+          <div class="success-box text-center">
+            <h4>Thank You! ✅</h4>
+            <p>Your feedback has been submitted successfully.</p>
+            <button class="btn btn-dark" onclick="closeSuccess()">Close</button>
+          </div>
+        </div>
+
+
+        <!-- forbidden city -->
+        <div class="col-md-4">
+          <div class="card gallery-card h-100">
+            <img src="images/forbidden city chine.jpg" class="card-img-top" alt="Great Wall Image">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Forbidden City</h5>
+              <p class="card-text">The Forbidden City served as the imperial palace for Chinese emperors for almost 500
+                years.
+                It is a magnificent example of traditional Chinese architecture and culture.</p>
+              <!-- Buttons Section -->
+              <div class="mt-auto d-flex gap-2">
+
+                <a href="forbiddencity.html" class="btn btn-primary flex-fill">
+                  Read More
+                </a>
+
+                <a href="#feedback" class="btn btn-primary flex-fill">
+                  Feedback
+                </a>
+
+              </div>
+
+            </div>
+            
+          </div>
+        </div>
+        <!-- wall of china -->
+        <div class="col-md-4">
+          <div class="card gallery-card h-100">
+            <img src="images/william-olivieri-HwY9R6_YzgM-unsplash.jpg" class="card-img-top" alt="Great Wall Image">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Great Wall Of China</h5>
+              <p class="card-text">The Great Wall Of china served as the imperial palace for Chinese emperors for almost
+                500
+                years.
+                It is a magnificent example of traditional Chinese architecture and culture.</p>
+              <!-- Buttons Section -->
+              <div class="mt-auto d-flex gap-2">
+
+                <a href="greatwall2.html" class="btn btn-primary flex-fill">
+                  Read More
+                </a>
+
+                <a href="#feedback" class="btn btn-primary flex-fill">
+                  Feedback
+                </a>
+
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- kremlin russia -->
+        <div class="col-md-4">
+          <div class="card gallery-card h-100">
+            <img src="images/kremlin russia.jpg" class="card-img-top" alt="Machu Picchu Image">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Moscow Kremlin</h5>
+              <p class="card-text">The Moscow Kremlin is a historic fortified complex at the heart of Moscow, serving as
+                the official residence of the President of Russia.</p>
+             
+              <!-- Buttons Section -->
+              <div class="mt-auto d-flex gap-2">
+
+                <a href="kremlinrussia.html" class="btn btn-primary flex-fill">
+                  Read More
+                </a>
+
+                <a href="#feedback" class="btn btn-primary flex-fill">
+                  Feedback
+                </a>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- hadia sophia -->
+        <div class="col-md-4">
+          <div class="card gallery-card h-100">
+            <img src="images/hagia sophia.jpg" class="card-img-top" alt="Mohenjo-Daro Image">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Hagia Sophia</h5>
+              <p class="card-text">Hagia Sophia, located in Istanbul, is a historic architectural marvel that served as
+                a cathedral, then a mosque, and now a museum.</p>
+              
+              <!-- Buttons Section -->
+              <div class="mt-auto d-flex gap-2">
+
+                <a href="hagiasophia.html" class="btn btn-primary flex-fill">
+                  Read More
+                </a>
+
+                <a href="#feedback" class="btn btn-primary flex-fill">
+                  Feedback
+                </a>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Petra -->
+        <div class="col-md-4">
+          <div class="card gallery-card h-100">
+            <img src="images/petra.jpg" class="card-img-top" alt="Petra Image">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title">Petra</h5>
+              <p class="card-text">An ancient city in Jordan famous for rock-cut architecture and desert setting.</p>
+              
+              <!-- Buttons Section -->
+              <div class="mt-auto d-flex gap-2">
+
+                <a href="petra2.html" class="btn btn-primary flex-fill">
+                  Read More
+                </a>
+
+                <a href="#feedback" class="btn btn-primary flex-fill">
+                  Feedback
+                </a>
+
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Making South zone  -->
+        <!-- Making north zone -->
+        <section class="py-5" id="southzone">
+          <div class="container">
+            <h1 class="text-center mb-5 about-heading">South Zone</h1>
+
+            <div class="row g-4">
+              <!-- ================= CARD TEMPLATE START ================= -->
+
+             <!-- Machu Picchu -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/willian-justen-de-vasconcellos-4hMET7vYTAQ-unsplash.jpg" class="card-img-top" alt="Machu Picchu Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Machu Picchu</h5>
+      <p class="card-text">
+        Machu Picchu is an ancient Incan city located high in the Andes Mountains of Peru, built in the 15th century during the reign of Emperor Pachacuti. It is famous for its advanced stone architecture, terraces, and its mysterious abandonment, making it one of the most iconic historical monuments in the world.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="machupicchu2.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Christ the Redeemer -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/effie-kimble-aMBnG1e9kiE-unsplash.jpg" class="card-img-top" alt="Christ the Redeemer Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Christ the Redeemer</h5>
+      <p class="card-text">
+        Christ the Redeemer is a massive Art Deco statue of Jesus Christ located atop Mount Corcovado in Rio de Janeiro, completed in 1931. It is a global symbol of Christianity and Brazil, offering panoramic views of the city and representing peace and unity.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="chirstredmeer.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Moai Statues -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/mooi.jpg" class="card-img-top" alt="Moai Statues Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Moai Statues</h5>
+      <p class="card-text">
+        The Moai are massive stone statues carved by the Rapa Nui people on Easter Island between 1250 and 1500 CE, representing revered ancestors. These iconic figures are known for their oversized heads and remain a powerful symbol of Polynesian culture and mystery.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="mooi.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Borobudur Temple -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/moro.jpg" class="card-img-top" alt="Borobudur Temple Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Borobudur Temple</h5>
+      <p class="card-text">
+        Borobudur Temple is the world’s largest Buddhist monument, built in the 9th century during the Sailendra dynasty in Central Java, Indonesia. The temple is famous for its massive stepped pyramid design, detailed stone carvings, and Buddhist stupas that symbolize the path to enlightenment.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="boro.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Tiwanaku -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/tiwa.jpg" class="card-img-top" alt="Tiwanaku Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Tiwanaku</h5>
+      <p class="card-text">
+        Tiwanaku is an ancient archaeological site near Lake Titicaca in Bolivia, dating back to around 400–1000 CE. It was the center of the Tiwanaku civilization, known for its impressive stone architecture, monumental gateways, and advanced agricultural techniques.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="tiwa.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Chichén Itzá -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/chichen.jpg" class="card-img-top" alt="Chichén Itzá Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Chichén Itzá</h5>
+      <p class="card-text">
+        Chichén Itzá is a large pre-Columbian archaeological site built by the Maya civilization in the Yucatán Peninsula, dating from the 7th to 10th centuries. It is renowned for its step pyramid, El Castillo, astronomical alignments, and intricate carvings reflecting Mayan culture, religion, and astronomy.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="chichen2.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+              <!-- Making East Zone  -->
+              <section class="py-5" id="eastzone">
+                <div class="container">
+                  <h1 class="text-center mb-5 about-heading">East Zone</h1>
+
+                  <div class="row g-4">
+                    <!-- ================= CARD TEMPLATE START ================= -->
+
+                    <!-- Angkor Wat -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/angkor watt.jpg" class="card-img-top" alt="Angkor Wat Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Angkor Wat</h5>
+      <p class="card-text">
+        Angkor Wat is the largest religious monument in the world, built in the early 12th century by the Khmer Empire as a Hindu temple dedicated to Vishnu. It later became a Buddhist site and is renowned for its grand scale, intricate stone carvings, and symbolic representation of Mount Meru.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="angkorwat2.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Prambanan Temple -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/pram.jpg" class="card-img-top" alt="Prambanan Temple Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Prambanan Temple</h5>
+      <p class="card-text">
+        Prambanan Temple is a 9th-century Hindu temple complex in Central Java, dedicated to the Trimurti gods—Brahma, Vishnu, and Shiva. It is famous for its tall, pointed architecture and detailed relief carvings depicting ancient Hindu epics.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="pram.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Bagan Temples -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/bagan.jpg" class="card-img-top" alt="Bagan Temples Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Bagan Temples</h5>
+      <p class="card-text">
+        Bagan is an ancient city in Myanmar, home to over 2,000 Buddhist temples, pagodas, and monasteries built between the 9th and 13th centuries. It is renowned for its vast plains dotted with stupas and intricate mural art, reflecting the religious and cultural achievements of the Pagan Kingdom.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="bagan.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Al-Masjid Al-Aqsa -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/masjid e aqsa.jpg" class="card-img-top" alt="Al-Masjid Al-Aqsa Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Al-Masjid Al-Aqsa</h5>
+      <p class="card-text">
+        Al-Masjid Al-Aqsa, located in Jerusalem, is one of the holiest sites in Islam and the third holiest mosque after Mecca and Medina. It has served as a center of worship, scholarship, and pilgrimage for centuries and is renowned for its historic architecture and spiritual significance.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="masjid e aqsa.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Gyeongbokgung Palace -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/srilanka.jpg" class="card-img-top" alt="Gyeongbokgung Palace Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Gyeongbokgung Palace</h5>
+      <p class="card-text">
+        Gyeongbokgung Palace, built in 1395, was the main royal palace of the Joseon Dynasty in Seoul. It is famous for its grand architecture, beautiful gardens, and the changing of the guard ceremony, reflecting Korea’s rich cultural heritage.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="srilanka.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Persepolis -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/iran.jpg" class="card-img-top" alt="Persepolis Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Persepolis</h5>
+      <p class="card-text">
+        Persepolis is the ancient ceremonial capital of the Achaemenid Persian Empire, founded by Darius I in 518 BCE and featuring monumental palaces, grand staircases, and elaborate reliefs. Today its impressive ruins near Shiraz reflect the empire’s architectural and artistic achievements and are recognized as a UNESCO World Heritage Site.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="iran.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                    <!-- Making West zone -->
+                    <section class="py-5" id="westzone">
+                      <div class="container">
+                        <h1 class="text-center mb-5 about-heading">West Zone</h1>
+
+                        <div class="row g-4">
+                          <!-- ================= CARD TEMPLATE START ================= -->
+
+                          <!-- Pantheon – Italy -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/itly.jpg" class="card-img-top" alt="Pantheon – Italy Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Pantheon – Italy</h5>
+      <p class="card-text">
+        The Pantheon in Rome, built around 118–125 CE, is one of the best-preserved ancient Roman temples, dedicated to all Roman gods. It is renowned for its massive domed roof, classical portico, and innovative engineering that influenced architecture for centuries.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="itly.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Tower of London -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/london tower.jpg" class="card-img-top" alt="Tower of London Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Tower of London</h5>
+      <p class="card-text">
+        The Tower of London, founded in 1066 by William the Conqueror, is a historic fortress and royal palace on the banks of the River Thames in London. It is famous for its iconic White Tower, medieval architecture, and its role as a royal residence, prison, treasury, and home to the Crown Jewels.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="london.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Alhambra – Spain -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/spain.jpg" class="card-img-top" alt="Alhambra – Spain Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Alhambra – Spain</h5>
+      <p class="card-text">
+        The Alhambra, located in Granada, Spain, is a stunning palace and fortress complex built during the Nasrid dynasty in the 13th–14th centuries. It is renowned for its Islamic architecture, intricate stucco work, beautiful courtyards, and lush gardens, reflecting the artistry of Moorish Spain.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="spain.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Neuschwanstein Castle -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/castle.jpg" class="card-img-top" alt="Neuschwanstein Castle Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Neuschwanstein Castle</h5>
+      <p class="card-text">
+        Neuschwanstein Castle, built in the 19th century by King Ludwig II of Bavaria, is a fairy-tale palace perched on a rugged hill near Füssen, Germany. It is renowned for its romantic architecture, picturesque towers, and scenic alpine surroundings, inspiring countless artists and even Disney’s Sleeping Beauty Castle.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="castle.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Acropolis of Athens -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/athens.jpg" class="card-img-top" alt="Acropolis of Athens Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Acropolis of Athens</h5>
+      <p class="card-text">
+        The Acropolis of Athens is an ancient citadel located on a rocky hill above the city of Athens, containing iconic structures such as the Parthenon, Erechtheion, and Temple of Athena Nike. It symbolizes the cultural, political, and architectural achievements of classical Greece and is a UNESCO World Heritage Site.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="athens.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Sagrada Familia -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/sargada.jpg" class="card-img-top" alt="Sagrada Familia Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Sagrada Familia</h5>
+      <p class="card-text">
+        The Sagrada Familia in Barcelona, Spain, is a monumental Roman Catholic basilica designed by the architect Antoni Gaudí. Its unique combination of Gothic and Art Nouveau styles, intricate facades, and towering spires make it one of the most extraordinary architectural landmarks in the world.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="sargada.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                          <!-- Making Our Gallary Section -->
+                          <!-- ================= OUR GALLERY ================= -->
+                          <section class="py-5" id="gallery">
+                            <div class="container">
+                              <h1 class="text-center mb-5 about-heading">Our Gallery</h1>
+
+                              <div class="row g-4">
+                                <!-- ================= CARD TEMPLATE START ================= -->
+
+                                <!-- Taj Mahal -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/4.webp" class="card-img-top" alt="Taj Mahal Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Taj Mahal</h5>
+      <p class="card-text">
+        A beautiful white marble mausoleum in India, symbol of eternal love and Mughal architecture excellence.
+      </p>
+      <!-- Buttons Section -->
+      <div class="mt-auto d-flex gap-2">
+        <a href="taj.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Pyramids of Giza -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/osama-elsayed-vqRMXgVtGXM-unsplash.jpg" class="card-img-top" alt="Pyramids Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Pyramids of Giza</h5>
+      <p class="card-text">
+        Ancient stone pyramids in Egypt, built as royal tombs for the pharaohs, showing incredible engineering skills.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="giza.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Great Wall of China -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/william-olivieri-HwY9R6_YzgM-unsplash.jpg" class="card-img-top" alt="Great Wall Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Great Wall of China</h5>
+      <p class="card-text">
+        A long fortification built to protect Chinese states from invasions, spanning thousands of kilometers.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="greatwall.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Machu Picchu -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/willian-justen-de-vasconcellos-4hMET7vYTAQ-unsplash.jpg" class="card-img-top" alt="Machu Picchu Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Machu Picchu</h5>
+      <p class="card-text">
+        An ancient Incan city in Peru with remarkable stone construction, terraces, and ceremonial spaces.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="machupicchu.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Mohenjo-Daro -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/mohen jo daro2.webp" class="card-img-top" alt="Mohenjo-Daro Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Mohenjo-Daro</h5>
+      <p class="card-text">
+        One of the world's earliest major cities of the Indus Valley Civilization, located in Pakistan.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="mohenjodaro.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Petra -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/petra.jpg" class="card-img-top" alt="Petra Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Petra</h5>
+      <p class="card-text">
+        An ancient city in Jordan famous for rock-cut architecture and desert setting.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="petra.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Colosseum -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/collosseum.jpg" class="card-img-top" alt="Colosseum Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Colosseum</h5>
+      <p class="card-text">
+        A grand Roman amphitheater known for massive structure and gladiatorial games.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="colosseum.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Angkor Wat -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/angkor watt.jpg" class="card-img-top" alt="Angkor Wat Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Angkor Wat</h5>
+      <p class="card-text">
+        A massive temple complex in Cambodia, largest religious monument in the world.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="angkorwat.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Stonehenge -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/stone.jpg" class="card-img-top" alt="Stonehenge Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Stonehenge</h5>
+      <p class="card-text">
+        A prehistoric monument in the UK, consisting of a ring of standing stones.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="stonehenge.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Chichen Itza -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/chichen.jpg" class="card-img-top" alt="Chichen Itza Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Chichen Itza</h5>
+      <p class="card-text">
+        A large pre-Columbian city built by the Maya people in Mexico.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="chichenitza.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Eiffel Tower -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/effil.jpg" class="card-img-top" alt="Eiffel Tower Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Eiffel Tower</h5>
+      <p class="card-text">
+        The iconic iron tower in Paris, France, and a symbol of modern engineering and tourism.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="eiffel.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Kremlin -->
+<div class="col-md-4">
+  <div class="card gallery-card h-100">
+    <img src="images/crem.jpg" class="card-img-top" alt="Kremlin Image">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">Kremlin</h5>
+      <p class="card-text">
+        Historic fortified complex in Moscow, Russia, including palaces, cathedrals, and government buildings.
+      </p>
+      <div class="mt-auto d-flex gap-2">
+        <a href="kremlin.html" class="btn btn-primary flex-fill">Read More</a>
+        <a href="#feedback" class="btn btn-primary flex-fill">Feedback</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+                                <!-- ================= CARD TEMPLATE END ================= -->
+                              </div>
+                            </div>
+                          </section>
+
+                          <section class="advertise-section" id="advertise">
+                            <div class="container">
+                              <h2 class="text-center mb-5">Plan Your Journey</h2>
+
+                              <div class="row g-4">
+                                <!-- BUS CARD -->
+                                <div class="col-md-4" id="bus-travel">
+                                  <div class="travel-card">
+
+                                    <div class="travel-img">
+                                      <img src="images/bus.png" alt="Bus Travel">
+                                    </div>
+
+                                    <h4>Bus Travel</h4>
+
+                                    <ul>
+                                      <li>Great Wall of China – Reachable by bus routes</li>
+                                      <li>Petra – Desert bus tours available</li>
+                                      <li>Angkor Wat – Comfortable bus journeys</li>
+                                      <li>Chichén Itzá – Bus tours from cities</li>
+                                      <li>Bagan – Local bus transport</li>
+                                    </ul>
+
+                                    <p class="question">Do you like to go?</p>
+                                    <button onclick="openBooking('Bus')">Go by Bus</button>
+
+                                  </div>
+                                </div>
+
+                                <!-- FLIGHT CARD -->
+
+                                <div class="col-md-4" id="flight-travel">
+                                  <div class="travel-card">
+
+                                    <div class="travel-img">
+                                      <img src="images/2222.png" alt="Flight Travel">
+                                    </div>
+
+                                    <h4>Flight Travel</h4>
+
+                                    <ul>
+                                      <li>Machu Picchu – Fly to Cusco</li>
+                                      <li>Eiffel Tower – International flights</li>
+                                      <li>Statue of Liberty – Flights to New York</li>
+                                      <li>Christ the Redeemer – Fly to Rio</li>
+                                      <li>Colosseum – Flights to Rome</li>
+                                    </ul>
+
+                                    <p class="question">Do you like to go?</p>
+                                    <button onclick="openBooking('Flight')">Go by Flight</button>
+
+                                  </div>
+                                </div>
+
+
+                                <!-- CAR CARD -->
+                                <div class="col-md-4" id="car-travel">
+                                  <div class="travel-card">
+
+                                    <div class="travel-img">
+                                      <img src="images/car.png" alt="Car Travel">
+                                    </div>
+
+                                    <h4>Car Travel</h4>
+
+                                    <ul>
+                                      <li>Acropolis – Road trips available</li>
+                                      <li>Alhambra – Scenic car routes</li>
+                                      <li>Tower of London – City drive</li>
+                                      <li>Neuschwanstein Castle – Mountain drive</li>
+                                      <li>Sagrada Familia – City car travel</li>
+                                    </ul>
+
+                                    <p class="question">Do you like to go?</p>
+                                    <button onclick="openBooking('Car')">Go by Car</button>
+
+                                  </div>
+                                </div>
+
+                          </section>
+
+                          <!-- BOOKING MODAL -->
+                          <div class="modal-box" id="bookingModal">
+                            <div class="modal-content">
+                              <h3>Book Your Ticket</h3>
+
+                              <form id="bookingForm">
+                                <input type="text" id="name" placeholder="Your Name" style="background-color: white;">
+                                <small class="error" id="nameError"></small>
+
+                                <input type="email" id="email" placeholder="Email Address"
+                                  style="background-color: white;">
+                                <small class="error" id="emailError"></small>
+
+                                <select id="destination">
+                                  <option value="">Select Destination</option>
+
+                                  <option>Great Wall of China</option>
+                                  <option>Forbidden City</option>
+                                  <option>Moscow Kremlin</option>
+                                  <option>Hagia Sophia</option>
+                                  <option>Machu Picchu</option>
+                                  <option>Christ the Redeemer</option>
+                                  <option>Moai Statues</option>
+                                  <option>Borobudur Temple</option>
+                                  <option>Tiwanaku</option>
+                                  <option>Chichén Itzá</option>
+                                  <option>Angkor Wat</option>
+                                  <option>Prambanan Temple</option>
+                                  <option>Bagan Temples</option>
+                                  <option>Al-Masjid Al-Aqsa</option>
+                                  <option>Dome of the Rock</option>
+                                  <option>Gyeongbokgung Palace</option>
+                                  <option>Persepolis</option>
+                                  <option>Pantheon</option>
+                                  <option>Tower of London</option>
+                                  <option>Alhambra</option>
+
+                                </select>
+
+                                <small class="error" id="destError"></small>
+
+                                <input type="date" id="date" style="background-color: white; color: black;">
+                                <small class="error" id="dateError"></small>
+                              </form>
+
+
+
+                              <div class="modal-actions">
+                                <button class="confirm" id="confirmBtn" onclick="confirmTicket()" disabled>
+                                  Confirm Ticket
+                                </button>
+                                <button class="cancel" onclick="closeBooking()">Cancel</button>
+                              </div>
+                            </div>
+                          </div>
+
+                          <!-- CONFIRMATION MODAL -->
+                          <div class="modal-box" id="confirmationModal1" onclick="closeConfirmOnOutside(event)">
+                            <div class="modal-content confirm-modal text-center">
+                              <div class="checkmark">✔</div>
+                              <h3>Booking Confirmed</h3>
+                              <p>Your ticket has been successfully booked.</p>
+
+                              <button class="cancel" onclick="closeConfirmation()">close</button>
+                            </div>
+                          </div>
+                    
+                          <!-- SITE MAP SECTION -->
+                          <section id="sitemap" class="sitemap-section">
+                            <div class="container">
+                              <h2 class="section-title">Site Map</h2>
+                              <div class="sitemap-grid">
+
+                                <!-- Column 1 -->
+                                <div class="sitemap-column">
+                                  <h3>Main Links</h3>
+                                  <ul>
+                                    <li><a href="#home">Home</a></li>
+                                    <li><a href="#northzone">North Zone</a></li>
+                                    <li><a href="#southzone">South Zone</a></li>
+                                    <li><a href="#eastzone">East Zone</a></li>
+                                    <li><a href="#westzone">West Zone</a></li>
+                                    <li><a href="#home">7 Wonders</a></li>
+                                  </ul>
+                                </div>
+
+                                <!-- Column 2 -->
+                                <div class="sitemap-column">
+                                  <h3>Gallery & Downloads</h3>
+                                  <ul>
+                                    <li><a href="#gallery">Gallery</a></li>
+                                    <li><a href="/1.docx">Download History (PDF/DOC)</a></li>
+                                  </ul>
+                                </div>
+
+                                <!-- Column 3 -->
+                                <div class="sitemap-column">
+                                  <h3>About & Contact</h3>
+                                  <ul>
+                                    <li><a href="#about-us">About Us</a></li>
+                                    <li><a href="#feedback">Feedback</a></li>
+                                    <li><a href="#contact">Contact Us</a></li>
+                                  </ul>
+                                </div>
+
+                                <!-- Column 4 -->
+                                <div class="sitemap-column">
+                                  <h3>Travel & Ads</h3>
+                                  <ul>
+                                    <li><a href="#bus-travel">Bus Travel</a></li>
+                                    <li><a href="#flight-travel">Flight Travel</a></li>
+                                    <li><a href="#car-travel">Car Travel</a></li>
+                                  </ul>
+                                </div>
+                              </div>
+                            </div>
+                          </section>
+      <!-- FEEDBACK WRAPPER SECTION -->
+                          <section class="feedback-wrapper" id="feedback2">
+                            <div class="feedback-container">
+
+                              <!-- LEFT SIDE -->
+                              <div class="feedback-left">
+                                <h1>LET’S CONNECT</h1>
+                                <p>Your feedback helps us improve and deliver a better experience.</p>
+
+                                <div class="contact">
+                                  <p>📍 Karachi, Pakistan</p>
+                                  <p>📞 +92 300 1234567</p>
+                                  <p>📞 +92 333 3919134</p>
+                                  <p>✉ support@historyworld.com</p>
+                                </div>
+                              </div>
+
+                              <!-- RIGHT SIDE -->
+                              <div class="feedback-right">
+                                <h2 style="color: white;">Service Feedback</h2>
+                                <p class="sub">Rate your experience</p>
+
+                                <form onsubmit="showModal(); return false;">
+                                  <!-- STAR RATING -->
+                                  <div class="rating">
+                                    <input type="radio" name="star" id="star5"><label for="star5">★</label>
+                                    <input type="radio" name="star" id="star4"><label for="star4">★</label>
+                                    <input type="radio" name="star" id="star3"><label for="star3">★</label>
+                                    <input type="radio" name="star" id="star2"><label for="star2">★</label>
+                                    <input type="radio" name="star" id="star1"><label for="star1">★</label>
+                                  </div>
+
+                                  <input type="text" placeholder="Your Name" required>
+                                  <input type="email" placeholder="Email Address" required>
+                                  <textarea placeholder="Share your thoughts..." required></textarea>
+
+                                  <button type="submit" class="pp12">Submit Feedback</button>
+                                </form>
+                              </div>
+                            </div>
+
+                            <!-- MODAL -->
+                            <div class="modal" id="modal">
+                              <h2>🎉 Thank You!</h2>
+                              <p>Your feedback has been submitted successfully.</p>
+                              <button onclick="closeModal()">Close</button>
+                            </div>
+                          </section>
+                          <!-- FULL-WIDTH FOOTER -->
+<footer class="site-footer">
+  <div class="footer-top py-5">
+    <div class="container-fluid px-5">
+      <div class="row text-white">
+
+        <!-- About Section -->
+        <div class="col-lg-4 col-md-6 mb-4">
+          <h5>About Us</h5>
+          <p>Discover the rich history of the world's most iconic monuments and cultural landmarks. Explore, learn, and get inspired by historical wonders.</p>
+        </div>
+
+    
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5>Quick Links</h5>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#gallery" class="footer-link">Gallery</a></li>
+            <li><a href="#wonders" class="footer-link">7 Wonders</a></li>
+            <li><a href="#feedback2" class="footer-link">Feedback</a></li>
+            <li><a href="#feedback2" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>Contact Us</h5>
+          <ul class="list-unstyled">
+            <li>Email: info@historicalworld.com</li>
+            <li>Phone: +123 456 7890</li>
+            <li>Address: 123 History Lane, World City</li>
+          </ul>
+        </div>
+
+        <!-- Newsletter & Social -->
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5>Stay Updated</h5>
+          <form class="d-flex mb-3">
+            <input type="email" class="form-control me-2" placeholder="Email Address">
+            <button class="btn btn-outline-light">Subscribe</button>
+          </form>
+          <h6>Follow Us</h6>
+          <div class="social-links">
+            <a href="#" class="footer-social"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="footer-social"><i class="bi bi-twitter"></i></a>
+            <a href="#" class="footer-social"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="footer-social"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom text-center py-3 text-white">
+    &copy; 2026 Historical World. All rights reserved.
+  </div>
+</footer>
+
+
+
+
+                          <script>
+                            function showModal() {
+                              document.getElementById('modal').style.display = 'block';
+                            }
+
+                            function closeModal() {
+                              document.getElementById('modal').style.display = 'none';
+                            }
+                          </script>
+
+
+                          <!-- java script -->
+                          <script
+                            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+                          <script>
+                            // Initialize carousel with 5 second interval
+                            var myCarousel = document.querySelector('#carouselExampleCaptions');
+                            var carousel = new bootstrap.Carousel(myCarousel, {
+                              interval: 5000,
+                              ride: 'carousel'
+                            });
+                            let dest = document.getElementById("destination").value.trim();
+
+                            if (dest === "") {
+                              destError.innerText = "Destination is required";
+                              valid = false;
+                            }
+
+                          </script>
+                          <script>
+                            function openBooking() {
+                              document.getElementById("bookingModal").style.display = "flex";
+                            }
+
+                            function closeBooking() {
+                              document.getElementById("bookingModal").style.display = "none";
+                              resetForm();
+                            }
+
+                            function resetForm() {
+                              document.getElementById("bookingForm").reset();
+                              clearErrors();
+                              document.getElementById("confirmBtn").disabled = true;
+                            }
+
+                            function clearErrors() {
+                              nameError.innerText = "";
+                              emailError.innerText = "";
+                              destError.innerText = "";
+                              dateError.innerText = "";
+                            }
+
+                            // REAL-TIME VALIDATION
+                            document.querySelectorAll("#bookingForm input").forEach(input => {
+                              input.addEventListener("input", validateForm);
+                            });
+
+                            function validateForm() {
+                              clearErrors();
+                              let valid = true;
+
+                              let name = nameInput = document.getElementById("name").value.trim();
+                              let email = document.getElementById("email").value.trim();
+                              let dest = document.getElementById("destination").value.trim();
+                              let date = document.getElementById("date").value;
+
+                              // NAME
+                              if (name === "") {
+                                nameError.innerText = "Name is required";
+                                valid = false;
+                              } else if (name.length < 3) {
+                                nameError.innerText = "Minimum 3 characters required";
+                                valid = false;
+                              }
+
+                              // EMAIL
+                              let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                              if (email === "") {
+                                emailError.innerText = "Email is required";
+                                valid = false;
+                              } else if (!emailPattern.test(email)) {
+                                emailError.innerText = "Invalid email format";
+                                valid = false;
+                              }
+
+                              // DESTINATION
+                              if (dest === "") {
+                                destError.innerText = "Destination is required";
+                                valid = false;
+                              }
+
+                              // DATE
+                              if (date === "") {
+                                dateError.innerText = "Travel date required";
+                                valid = false;
+                              } else {
+                                const selectedDate = new Date(date);
+                                const today = new Date();
+
+                                // Time remove karne ke liye (sirf date compare hogi)
+                                today.setHours(0, 0, 0, 0);
+
+                                if (selectedDate <= today) {
+                                  dateError.innerText = "Travel date must be after today";
+                                  valid = false;
+                                }
+                              }
+
+
+                              // ENABLE / DISABLE BUTTON
+                              document.getElementById("confirmBtn").disabled = !valid;
+                              return valid;
+                            }
+
+                            function confirmTicket() {
+                              if (!validateForm()) return;
+
+                              document.getElementById("bookingModal").style.display = "none";
+                              document.getElementById("confirmationModal1").style.display = "flex";
+                            }
+
+                            function cancelAfterConfirm() {
+                              document.getElementById("confirmationModal").style.display = "none";
+                              resetForm();
+                            }
+                          </script>
+                          <script>
+                            function closeConfirmation() {
+                              document.getElementById("confirmationModal1").style.display = "none";
+                            }
+                            document.getElementById("confirmationModal").style.display = "flex";
+                            function closeConfirmation() {
+                              let modal = document.getElementById("confirmationModal1");
+                              modal.classList.add("modal-hide");
+
+                              setTimeout(() => {
+                                modal.style.display = "none";
+                                modal.classList.remove("modal-hide");
+                              }, 300);
+                            }
+
+                          </script>
+                          <script>
+
+                            function openFeedback(monument) {
+                              document.getElementById("popup").style.display = "flex";
+                              document.getElementById("monumentName").value = monument;
+                            }
+
+                            function closeFeedback() {
+                              document.getElementById("popup").style.display = "none";
+                            }
+
+                            function closeSuccess() {
+                              document.getElementById("success").style.display = "none";
+                            }
+
+                            document.getElementById("feedbackForm").addEventListener("submit", function (e) {
+                              e.preventDefault();
+
+                              let name = document.getElementById("userName").value.trim();
+                              let email = document.getElementById("userEmail").value.trim();
+                              let exp = document.getElementById("experience").value;
+                              let msg = document.getElementById("message").value.trim();
+                              let emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+                              if (name === "" || email === "" || exp === "" || msg === "" || !email.match(emailPattern)) {
+                                document.getElementById("error").style.display = "block";
+                                return;
+                              }
+
+                              document.getElementById("error").style.display = "none";
+                              document.getElementById("popup").style.display = "none";
+                              document.getElementById("success").style.display = "flex";
+
+                              this.reset();
+                            });
+
+                          </script>
+                          <script>
+                            document.addEventListener("DOMContentLoaded", function () {
+
+                              // Sab feedback anchor tags select karo
+                              const feedbackLinks = document.querySelectorAll('a[href="#feedback"]');
+
+                              feedbackLinks.forEach(function (link) {
+
+                                link.addEventListener("click", function (e) {
+                                  e.preventDefault(); // Default scroll stop karega
+
+                                  // Popup open karo
+                                  document.getElementById("popup").style.display = "flex";
+                                });
+
+                              });
+
+                            });
+                          </script>
+
+                          <script>
+
+                            function showModal() {
+                              document.getElementById("modal").style.display = "block";
+                            }
+
+                            function closeModal() {
+                              document.getElementById("modal").style.display = "none";
+                            }
+
+                          </script>
+                          <script>
+function closeFeedback() {
+  document.getElementById("popup").style.display = "none";
+}
+</script>
+
+
+
+
+</body>
+
+</html>
